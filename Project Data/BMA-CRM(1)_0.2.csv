@@ -1,0 +1,20 @@
+Bayesian Model Averaging Continuous Reassessment Method (BMA-CRM),,,,,,
+,Dose1,Dose2,Dose3,Dose4,Dose5,# of patients
+Selection %,0,0,0.21,0.47,0.32,
+# of Pts treated,3.3,4.1,6.7,9.2,6.6,30
+Scenario 9,,,,,,
+True DLT rate,0.01,0.03,0.06,0.12,0.2,
+Selection %,0,0.01,0.07,0.32,0.6,
+# of Pts treated,3.3,4,5.1,7.5,10,30
+Scenario 10,,,,,,
+True DLT rate,0.01,0.03,0.05,0.08,0.12,
+Selection %,0,0,0.03,0.16,0.8,
+# of Pts treated,3.3,3.9,4.6,5.6,12.7,30
+Scenario 11,,,,,,
+True DLT rate,0.2,0.38,0.5,0.62,0.75,
+Selection %,0.56,0.1,0,0,0,
+# of Pts treated,17.7,5.2,0.8,0.1,0,23.8
+Scenario 12,,,,,,
+True DLT rate,0.03,0.08,0.15,0.2,0.4,
+Selection %,0,0.12,0.36,0.44,0.09,
+# of Pts treated,4.2,6.9,8.9,7.2,2.8,30

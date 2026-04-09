@@ -1,0 +1,50 @@
+Operating Characteristics for 3+3,,,,,,,
+,Dose 1,Dose 2,Dose 3,Dose 4,Dose 5,Number of Patients,% Early Stopping
+Scenario 1,,,,,,,
+True DLT rate,0.2,0.3,0.45,0.6,0.75,,
+Selection %,37.1,25.2,5.2,0.9,0,,31.6
+% Pts treated,46.7,34,15.5,3.4,0.4,10.8,
+Scenario 2,,,,,,,
+True DLT rate,0.18,0.24,0.32,0.45,0.58,,
+Selection %,28.7,26.7,14.5,2.8,0.3,,27
+% Pts treated,39.4,31.2,19.9,7.8,1.7,12.1,
+Scenario 3,,,,,,,
+True DLT rate,0.08,0.2,0.3,0.45,0.6,,
+Selection %,30.3,35.6,22.1,4.3,0.4,,7.3
+% Pts treated,30.8,33.2,23.9,10.1,2,14.1,
+Scenario 4,,,,,,,
+True DLT rate,0.1,0.2,0.23,0.3,0.4,,
+Selection %,27.6,23.3,21.9,12.3,3.7,,11.2
+% Pts treated,29.5,28.9,21.6,13.8,6.2,14.7,
+Scenario 5,,,,,,,
+True DLT rate,0.05,0.1,0.2,0.32,0.48,,
+Selection %,9.9,28.1,35.2,20.9,3.5,,2.4
+% Pts treated,21.5,25.3,26.6,19,7.5,17.1,
+Scenario 6,,,,,,,
+True DLT rate,0.03,0.08,0.2,0.4,0.65,,
+Selection %,7,29.8,46.9,14.7,0.4,,1.2
+% Pts treated,20.6,25.7,29.3,19.7,4.8,16.8,
+Scenario 7,,,,,,,
+True DLT rate,0.02,0.05,0.1,0.2,0.35,,
+Selection %,2,8.3,28.8,39.5,21,,0.4
+% Pts treated,17,18.8,22.5,24.4,17.3,19.2,
+Scenario 8,,,,,,,
+True DLT rate,0.01,0.03,0.07,0.2,0.28,,
+Selection %,0.9,4.2,31.3,31.7,31.9,,0
+% Pts treated,16.2,17.6,22.7,24.6,18.9,19.2,
+Scenario 9,,,,,,,
+True DLT rate,0.01,0.03,0.06,0.12,0.2,,
+Selection %,0.8,2.8,14.5,29.1,52.7,,0.1
+% Pts treated,16.1,17.3,19.7,22.4,24.4,19.3,
+Scenario 10,,,,,,,
+True DLT rate,0.01,0.03,0.05,0.08,0.12,,
+Selection %,0.9,2.3,6,13.1,77.6,,0.1
+% Pts treated,16.3,17.4,18.4,19.9,28,19.2,
+Scenario 11,,,,,,,
+True DLT rate,0.2,0.38,0.5,0.62,0.75,,
+Selection %,49.1,16.4,2.1,0.2,0,,32.2
+% Pts treated,52.8,34.8,10.7,1.6,0.1,10.1,
+Scenario 12,,,,,,,
+True DLT rate,0.03,0.08,0.15,0.26,0.4,,
+Selection %,7.1,16.8,36.2,30,9,,0.9
+% Pts treated,19.1,22.4,25,21.8,11.7,18.1,

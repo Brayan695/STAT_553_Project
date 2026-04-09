@@ -1,0 +1,32 @@
+Bayesian Model Averaging Continuous Reassessment Method (BMA-CRM),,,,,,
+,Dose1,Dose2,Dose3,Dose4,Dose5,# of patients
+Scenario 1,,,,,,
+True DLT rate,0.2,0.3,0.45,0.6,0.75,
+Selection %,0.54,0.21,0.01,0,0,
+# of Pts treated,16.4,7.3,1.5,0.2,0,25.3
+Scenario 2,,,,,,
+True DLT rate,0.18,0.24,0.32,0.45,0.58,
+Selection %,0.39,0.29,0.1,0.01,0,
+# of Pts treated,13.8,7.7,3.3,0.8,0.1,25.7
+Scenario 3,,,,,,
+True DLT rate,0.08,0.2,0.3,0.45,0.6,
+Selection %,0.2,0.52,0.23,0.02,0,
+# of Pts treated,9.5,12.2,6,1.5,0.2,29.3
+Scenario 4,,,,,,
+True DLT rate,0.1,0.18,0.2,0.3,0.4,
+Selection %,0.17,0.34,0.3,0.12,0.02,
+# of Pts treated,9.3,9.6,6,3,0.9,28.9
+Scenario 5,,,,,,
+True DLT rate,0.05,0.1,0.2,0.32,0.48,
+Selection %,0.01,0.27,0.51,0.18,0.02,
+# of Pts treated,5.2,9.3,9.5,4.6,1.1,29.7
+Scenario 6,,,,,,
+True DLT rate,0.03,0.08,0.2,0.4,0.65,
+Selection %,0.01,0.23,0.63,0.12,0,
+# of Pts treated,4.4,8.7,11.9,4.6,0.5,30
+Scenario 7,,,,,,
+True DLT rate,0.02,0.05,0.1,0.2,0.35,
+Selection %,0,0.03,0.25,0.54,0.17,
+# of Pts treated,3.6,5,8.1,9.1,4.2,30
+Scenario 8,,,,,,
+True DLT rate,0.01,0.03,0.07,0.2,0.28,

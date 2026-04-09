@@ -1,0 +1,50 @@
+BOIN,,,,,,,
+,Dose 1,Dose 2,Dose 3,Dose 4,Dose 5,Number of Patients,% Early Stopping
+Scenario 1,,,,,,,
+True DLT rate,0.3,0.42,0.55,0.68,0.8,,
+Selection %,60.5,19.6,2.3,0.1,0,,17.5
+% Pts treated,67,27.1,5.4,0.5,0,26.7,
+Scenario 2,,,,,,,
+True DLT rate,0.3,0.35,0.44,0.55,0.67,,
+Selection %,45.9,26.8,8.4,2,0,,16.9
+% Pts treated,58.9,28.6,10,2.2,0.3,26.8,
+Scenario 3,,,,,,,
+True DLT rate,0.12,0.3,0.42,0.55,0.7,,
+Selection %,19.2,54.2,23.2,2.9,0,,0.5
+% Pts treated,30.2,44.3,20.7,4.5,0.3,29.9,
+Scenario 4,,,,,,,
+True DLT rate,0.15,0.3,0.34,0.42,0.52,,
+Selection %,22.8,39.9,25.9,8.8,1.8,,0.8
+% Pts treated,33.4,37.9,19.9,7.1,1.8,29.8,
+Scenario 5,,,,,,,
+True DLT rate,0.05,0.15,0.3,0.42,0.58,,
+Selection %,1.1,23.3,50.4,23.3,1.9,,0
+% Pts treated,13.9,30.9,35.4,16.9,3,30,
+Scenario 6,,,,,,,
+True DLT rate,0.03,0.1,0.3,0.5,0.72,,
+Selection %,0.2,17.9,67.4,14.3,0.2,,0
+% Pts treated,11.6,27.2,43.3,16.3,1.5,30,
+Scenario 7,,,,,,,
+True DLT rate,0.02,0.06,0.15,0.3,0.45,,
+Selection %,0,1.3,22.5,54.2,22,,0
+% Pts treated,10.8,14.4,26.8,32.4,15.7,30,
+Scenario 8,,,,,,,
+True DLT rate,0.03,0.08,0.18,0.3,0.36,,
+Selection %,0.1,2.6,26.7,40.3,30.3,,0
+% Pts treated,11.3,16.6,28.5,27,16.6,30,
+Scenario 9,,,,,,,
+True DLT rate,0.01,0.04,0.08,0.18,0.3,,
+Selection %,0,0.1,3.1,30,66.8,,0
+% Pts treated,10.3,11.7,16,26.7,35.3,30,
+Scenario 10,,,,,,,
+True DLT rate,0.01,0.03,0.06,0.1,0.18,,
+Selection %,0,0,0.3,5.1,94.6,,0
+% Pts treated,10.3,11.1,12.6,16.8,49.2,30,
+Scenario 11,,,,,,,
+True DLT rate,0.3,0.45,0.55,0.68,0.8,,
+Selection %,65,15.7,1.7,0.1,0,,17.5
+% Pts treated,69.6,25.5,4.5,0.3,0,26.7,
+Scenario 12,,,,,,,
+True DLT rate,0.04,0.1,0.24,0.3,0.5,,
+Selection %,0.2,7.6,34.7,44.1,13.4,,0
+% Pts treated,11.9,21.3,31.2,24.8,10.8,30,
